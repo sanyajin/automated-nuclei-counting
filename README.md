@@ -1,5 +1,7 @@
 # Automated Nuclei Counting in Microscopy Images Using Difference-of-Gaussians Filtering
 
+[![DOI](https://zenodo.org/badge/github/1499620080.svg)](https://doi.org/10.5281/zenodo.25302807)
+
 **Author:** Sanya Esser — University of Tübingen, Germany  
 **Version:** 1.0.0  
 **Development:** June 2026
@@ -71,7 +73,11 @@ The scientific concept, analytical objectives and functional requirements were d
 
 ## Citation
 
-Please cite the version-specific Zenodo DOI once the release has been archived. Citation metadata is provided in `CITATION.cff`. No DOI has been assigned at packaging time.
+If you use this software in your research, please cite:
+
+Esser, S. (2026). Automated Nuclei Counting in Microscopy
+Images Using Difference-of-Gaussians Filtering (v1.0.0).
+Zenodo. https://doi.org/10.5281/zenodo.25302807
 
 ## License
 
