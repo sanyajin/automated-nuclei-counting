@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the version-specific archived release."
+title: "Automated Nuclei Counting in Microscopy Images Using Difference-of-Gaussians Filtering"
+type: software
+authors:
+  - family-names: Esser
+    given-names: Sanya
+    affiliation: "University of Tübingen, Germany"
+version: 1.0.0
+license: MIT

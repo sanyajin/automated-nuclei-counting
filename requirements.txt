@@ -1,0 +1,5 @@
+# Original dependency versions are unknown. pip selects compatible releases.
+numpy
+Pillow
+scikit-image
+openpyxl
